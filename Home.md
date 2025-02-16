@@ -1,0 +1,14 @@
+- User (Jugador) – Para manejar registros, dinero, progreso, etc.
+- Ship (Nave) – Cada jugador puede poseer varias naves.
+- Model (Modelo de nave) – Define características base de cada tipo de nave.
+- Planet (Planeta) – Destinos donde se pueden realizar misiones y transacciones.
+- Mission (Misión) – Para transportar mercancía entre planetas y ganar dinero.
+- Cargo (Carga) – Mercancía que se transporta en misiones (puede tener peso, tipo, valor, restricciones).
+- Storage (Almacen de carga)
+- Market (Mercado) – Para comprar y vender mercancía en cada planeta (podría haber fluctuaciones de precio).
+- Upgrade (Mejora) – Para mejorar naves (ej. más velocidad, más capacidad de carga, mejores escudos).
+- Transaction (Transacción) – Para registrar compras/ventas de naves, mejoras, mercancías, etc.
+- Fuel (Combustible) – Para limitar los viajes y agregar estrategia (cada viaje gasta combustible).
+- Faction (Facción) – Para agregar mecánicas de reputación con diferentes grupos en el universo.
+- Pirates (Piratas/NPCs) – Para eventos aleatorios o combate en ciertas rutas.
+- Event (Evento) – Para sucesos aleatorios en el viaje (piratas, averías, descubrimientos, etc.).
